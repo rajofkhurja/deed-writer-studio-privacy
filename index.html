@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="English and Hindi privacy policy for the Deed Writer Studio Windows application.">
+<title>Privacy Policy | Deed Writer Studio</title>
+<style>
+:root { color-scheme: light; --ink: #18302e; --muted: #4b605d; --accent: #006357; --line: #cadbd6; --paper: #fff; --bg: #f3f8f6; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.65 system-ui, "Nirmala UI", Mangal, sans-serif; color: var(--ink); background: var(--bg); }
+header, main, footer { width: min(100% - 2rem, 52rem); margin-inline: auto; }
+header { padding-block: 2rem 1rem; }
+h1, h2, h3 { line-height: 1.26; overflow-wrap: break-word; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: .35rem 0 .65rem; }
+h2 { font-size: 1.65rem; margin: 0 0 1rem; }
+h3 { font-size: 1.15rem; margin: 1.9rem 0 .45rem; }
+p, ul { margin: .6rem 0; }
+ul { padding-inline-start: 1.3rem; }
+li + li { margin-top: .45rem; }
+a { color: var(--accent); overflow-wrap: anywhere; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
+nav a { padding: .4rem .85rem; background: var(--paper); border: 1px solid var(--line); border-radius: .5rem; }
+article { margin-block: 1rem; padding: clamp(1rem, 5vw, 2.25rem); border: 1px solid var(--line); border-radius: .85rem; background: var(--paper); }
+footer { padding: 0 0 1.5rem; color: var(--muted); }
+.meta { color: var(--muted); }
+.brand { font-weight: 700; margin: 0; }
+</style>
+</head>
+<body>
+<header id="top">
+<p class="brand">Deed Writer Studio</p>
+<h1>Privacy Policy <span lang="hi">/ गोपनीयता नीति</span></h1>
+<p class="meta">Windows app · Microsoft Store ID 9NXN94KBTX0T</p>
+<nav aria-label="Policy language">
+<a href="#en">English</a>
+<a href="#hi" lang="hi">हिन्दी</a>
+</nav>
+</header>
+<main>
+<article id="en" lang="en" aria-labelledby="heading-en">
+<h2 id="heading-en">English</h2>
+<p><strong>Publisher</strong> Durgesh Kumar Gupta, India<br>
+<strong>Last updated</strong> <time datetime="2026-12-18">18 December 2026</time></p>
+<p>Deed Writer Studio is a Windows office application for preparing sale deeds, gift deeds and supporting documents. The office using the application decides what information to collect, why it is needed and who may access it. Manual entry, valuation and Word document generation run locally.</p>
+
+<h3>1. Personal information used in cases</h3>
+<p>Authorized office staff enter information about parties, witnesses and, where relevant, representatives. A case can contain names, relationships, dates or years of birth, addresses, phone numbers, identity details, property and land-record information, ownership shares, consideration, bank and payment references, and stamp details. Some cases can include caste or category or disability information when needed for an applicable document or concession. The application uses these details to prepare and review drafts, calculate valuation and fees, manage case history and produce documents. Local accounts, permissions and activity records support access control and accountability.</p>
+<p>The Aadhaar field retains only the last four digits. Where the application includes Aadhaar in a generated document, it masks the preceding digits. A full PAN can be stored where required for a party, shown to users with the applicable permission and included in relevant outputs. The witness card workflow uses Aadhaar only. Do not enter a full Aadhaar number in notes, other free-text fields or document uploads. Reading text from an identity card is transcription and does not verify identity with UIDAI.</p>
+
+<h3>2. Local storage, access and recovery</h3>
+<p>The application keeps records in the local Windows profile. The private database uses SQLCipher encryption at rest, separate from the public circle-rate catalogue. Windows DPAPI protects the local key under the Windows user profile. The application uses sign-in, administrator and operator roles, and case access permissions. Authorized users can still see and use information in an open session.</p>
+<p>Portable backups are encrypted. Keep the recovery code separate from the backup and share it only with an authorized person. An authorized operator can use the code and backup to restore to another compatible computer and establish local key protection there. Loss of the recovery code can prevent recovery after the original key or profile is lost. The office controls backup locations and retention.</p>
+
+<h3>3. Optional online processing and permission</h3>
+<ul>
+<li><strong>OpenAI OCR.</strong> With a configured API account and the operator's confirmation, the application sends selected image or PDF files to OpenAI for text extraction. The operator must obtain permission from the person concerned before sending real records and must ensure the transfer is permitted. The selected file can show identifiers, a photo, a QR code or other details beyond the returned fields. The approved OCR result is applied only after review. Use a suitably masked copy when lawful and appropriate, or enter the needed information manually.</li>
+<li><strong>OpenAI draft review and rate extraction.</strong> When an operator chooses the online language review, the application sends selected paragraphs after applying its masking rules. Review the preview for personal details that masking may have missed. The optional rate-extraction feature can send a selected public circle-rate PDF after confirmation. Use published rate material only.</li>
+<li><strong>Hindi dictation.</strong> Continuous dictation uses browser speech recognition with an in-app enable choice and microphone permission. The browser can send speech to its recognition provider, depending on browser behavior and settings. Speak only with appropriate permission. Stop dictation and revoke microphone access in browser settings when needed. The package also contains a separate optional OpenAI audio transcription path for short village-name, person-name or address recordings. Where exposed and configured, it sends recorded audio segments to OpenAI when selected for use. Manual entry is available.</li>
+</ul>
+<p>Online processing follows the provider's terms, data controls and retention practices and may take place outside India. The OCR and draft-review API requests ask OpenAI to skip storing the response for later retrieval. Other provider retention can still apply, including abuse-monitoring logs or exceptions. Removing a local copy does not remove information already sent. See <a href="https://platform.openai.com/docs/guides/your-data">OpenAI API data controls</a> and the applicable browser provider's privacy information.</p>
+
+<h3>4. Temporary files, Word exports and paper copies</h3>
+<p>The OCR workflow processes submitted files in memory. It does not add the original card image or PDF to the saved case as part of OCR. The selected file on disk remains under the office's control. Approved extracted details can become part of the case. A Word document explicitly saved back to the case is stored as an encrypted copy. Only attach documents needed for the case.</p>
+<p>Downloaded Word files, any temporary files made by Word or Windows during editing or printing, copies synced or shared from the computer, print queues and paper copies can expose the information they contain. Database encryption does not protect those copies. The office should control who can view, send, print, retain and dispose of them and disclose information to registration authorities or other recipients only when authorized or required by law.</p>
+
+<h3>5. Retention and deletion</h3>
+<p>The office is responsible for retaining case records, case history, activity records, backups and exports for as long as needed for the work and any applicable recordkeeping or legal obligations. The application has backup retention settings. These settings do not remove case records, old copies kept elsewhere, printed documents or provider-held copies. If erasure is appropriate, the office must consider live records, revisions, backups, exports and paper copies separately. Ordinary deletion does not guarantee secure erasure from storage media.</p>
+
+<h3>6. Privacy requests and Indian law</h3>
+<p>Contact the office that prepared the document for a request about your case. For a privacy question, concern or help routing a request, email <a href="mailto:rajofkhurja@gmail.com">rajofkhurja@gmail.com</a> (Durgesh Kumar Gupta, India). You can ask about access, correction or erasure, raise a grievance, or withdraw consent for future consent-based optional processing, subject to applicable law. The office may verify your identity and retain records where law requires it. Please send a brief description and a case reference if available. Do not email full Aadhaar numbers, PAN, original identity documents, passwords or recovery codes.</p>
+<p>The office is responsible for meeting applicable Indian privacy, Aadhaar and recordkeeping requirements. The <a href="https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf">Digital Personal Data Protection Act, 2023</a> and <a href="https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf#page=24">Digital Personal Data Protection Rules, 2025</a> have phased commencement. Rights and obligations apply as the relevant provisions take effect and where they govern the activity.</p>
+
+<h3>7. This policy website</h3>
+<p>This page has no forms or publisher-added analytics. When served on GitHub Pages, GitHub logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Microsoft Store and external links are subject to their respective providers' privacy practices.</p>
+</article>
+
+<article id="hi" lang="hi" aria-labelledby="heading-hi">
+<h2 id="heading-hi">हिन्दी</h2>
+<p><strong>प्रकाशक</strong> दुर्गेश कुमार गुप्ता, भारत<br>
+<strong>अंतिम अद्यतन</strong> <time datetime="2026-12-18">18 दिसंबर 2026</time></p>
+<p>Deed Writer Studio बैनामा, दानपत्र और सहायक दस्तावेज़ तैयार करने का Windows कार्यालय ऐप है। ऐप इस्तेमाल करने वाला कार्यालय तय करता है कि कौन-सी जानकारी क्यों लेनी है और उसे कौन देख सकता है। मैन्युअल एंट्री, मालियत की गणना और Word दस्तावेज़ बनाना स्थानीय कंप्यूटर पर होता है।</p>
+
+<h3>1. केस में इस्तेमाल होने वाली व्यक्तिगत जानकारी</h3>
+<p>अधिकृत कार्यालय कर्मचारी पक्षकारों, गवाहों और जहाँ लागू हो, प्रतिनिधियों की जानकारी भरते हैं। केस में नाम, सम्बन्ध, जन्मतिथि या जन्मवर्ष, पता, मोबाइल नम्बर, पहचान विवरण, सम्पत्ति और भूमि अभिलेख, स्वामित्व के हिस्से, प्रतिफल, बैंक और भुगतान के संदर्भ तथा स्टाम्प का विवरण हो सकता है। दस्तावेज़ या लागू रियायत के लिए ज़रूरी होने पर किसी केस में जाति, वर्ग या दिव्यांगता की जानकारी भी हो सकती है। ऐप इन विवरणों से मसौदा तैयार करता है, उसकी समीक्षा, मालियत और शुल्क की गणना, केस का इतिहास और दस्तावेज़ बनाने में मदद करता है। स्थानीय खाते, अनुमतियाँ और गतिविधि अभिलेख पहुँच नियंत्रित करने और जवाबदेही के लिए इस्तेमाल होते हैं।</p>
+<p>आधार के लिए निर्धारित फ़ील्ड में केवल अंतिम चार अंक रखे जाते हैं। जहाँ तैयार दस्तावेज़ में आधार का उल्लेख होता है, पहले के अंक छिपाए जाते हैं। जहाँ ज़रूरी हो, पक्षकार का पूरा PAN सहेजा जा सकता है, सम्बन्धित अनुमति वाले उपयोगकर्ता उसे देख सकते हैं और वह लागू दस्तावेज़ों में आ सकता है। गवाह के कार्ड की एंट्री में केवल आधार का विकल्प है। नोट, खुले टेक्स्ट फ़ील्ड या अपलोड किए जाने वाले दस्तावेज़ में पूरा आधार नम्बर न डालें। पहचान पत्र से टेक्स्ट पढ़ने पर UIDAI से पहचान का सत्यापन नहीं होता।</p>
+
+<h3>2. स्थानीय भंडारण, पहुँच और रिकवरी</h3>
+<p>ऐप अभिलेखों को स्थानीय Windows प्रोफ़ाइल में रखता है। निजी डेटाबेस SQLCipher से एन्क्रिप्ट किया जाता है और सार्वजनिक सर्किल रेट सूची उससे अलग रहती है। Windows DPAPI स्थानीय कुंजी को Windows उपयोगकर्ता की प्रोफ़ाइल के अंतर्गत सुरक्षित करता है। ऐप में साइन-इन, एडमिन और ऑपरेटर की भूमिकाएँ तथा केस देखने की अनुमतियाँ हैं। अधिकृत उपयोगकर्ता खुले सत्र में जानकारी देख और इस्तेमाल कर सकते हैं।</p>
+<p>दूसरे कंप्यूटर पर बहाल किए जा सकने वाले बैकअप एन्क्रिप्ट रहते हैं। रिकवरी कोड बैकअप से अलग रखें और केवल अधिकृत व्यक्ति को दें। अधिकृत कर्मचारी बैकअप और रिकवरी कोड से किसी दूसरे संगत कंप्यूटर पर डेटा बहाल कर सकते हैं और वहाँ स्थानीय कुंजी की सुरक्षा सेट कर सकते हैं। मूल कुंजी या प्रोफ़ाइल खो जाने के बाद रिकवरी कोड भी उपलब्ध न हो तो डेटा बहाल करना असम्भव हो सकता है। बैकअप कहाँ और कितने समय तक रखा जाए, यह कार्यालय तय करता है।</p>
+
+<h3>3. वैकल्पिक ऑनलाइन प्रोसेसिंग और अनुमति</h3>
+<ul>
+<li><strong>OpenAI OCR।</strong> API खाता कॉन्फ़िगर होने और ऑपरेटर की पुष्टि के बाद चुनी हुई इमेज या PDF टेक्स्ट निकालने के लिए OpenAI को भेजी जाती है। वास्तविक अभिलेख भेजने से पहले ऑपरेटर सम्बन्धित व्यक्ति की अनुमति ले और सुनिश्चित करे कि फ़ाइल भेजना अनुमत है। भेजी गई फ़ाइल में फ़ोटो, QR कोड, पहचान नम्बर या ऐसे अन्य विवरण भी दिख सकते हैं जो OCR के नतीजे में नहीं आते। OCR से मिले विवरण समीक्षा के बाद ही एंट्री में भरे जाते हैं। जहाँ कानून और काम के मुताबिक उचित हो, अतिरिक्त विवरण ढककर फ़ाइल भेजें या जानकारी हाथ से भरें।</li>
+<li><strong>OpenAI से मसौदा समीक्षा और दर सूची पढ़ना।</strong> ऑनलाइन भाषा समीक्षा चुनने पर ऐप अपनी मास्किंग के बाद चयनित अनुच्छेद OpenAI को भेजता है। भेजने से पहले प्रीव्यू में देखें कि कोई व्यक्तिगत जानकारी छूट तो नहीं गई। वैकल्पिक दर सूची सुविधा पुष्टि के बाद चुनी गई सार्वजनिक सर्किल रेट PDF भेज सकती है। इसमें केवल प्रकाशित दर सामग्री इस्तेमाल करें।</li>
+<li><strong>हिन्दी डिक्टेशन।</strong> लगातार बोलकर लिखने की सुविधा ब्राउज़र की speech recognition सेवा इस्तेमाल करती है। इसे ऐप में चालू करना और माइक्रोफ़ोन की अनुमति देना होता है। ब्राउज़र के व्यवहार और सेटिंग के अनुसार आवाज़ उसकी पहचान सेवा को भेजी जा सकती है। उचित अनुमति लेकर ही बोलें। ज़रूरत पड़ने पर डिक्टेशन रोकें और ब्राउज़र में माइक्रोफ़ोन की अनुमति हटा दें। पैकेज में गाँव, व्यक्ति के नाम या पते की छोटी रिकॉर्डिंग पढ़ने के लिए अलग वैकल्पिक OpenAI सुविधा भी है। जहाँ यह विकल्प उपलब्ध और कॉन्फ़िगर हो, उसे चुनने पर रिकॉर्डिंग के अंश OpenAI को जाते हैं। जानकारी हाथ से भरने का विकल्प उपलब्ध है।</li>
+</ul>
+<p>ऑनलाइन प्रोसेसिंग पर सम्बन्धित सेवा की शर्तें, डेटा नियंत्रण और डेटा रखने के नियम लागू होते हैं। यह प्रोसेसिंग भारत के बाहर भी हो सकती है। OCR और मसौदा समीक्षा के API अनुरोधों में OpenAI से जवाब को बाद में फिर से पाने के लिए सहेजने से मना किया जाता है। इसके बावजूद दुरुपयोग की निगरानी या अन्य अपवादों के तहत सेवा कुछ डेटा रख सकती है। स्थानीय कॉपी हटाने से पहले भेजी गई जानकारी सेवा से नहीं हटती। <a href="https://platform.openai.com/docs/guides/your-data">OpenAI API डेटा नियंत्रण</a> और इस्तेमाल किए गए ब्राउज़र की गोपनीयता सूचना देखें।</p>
+
+<h3>4. अस्थायी फ़ाइलें, Word और छपी प्रतियाँ</h3>
+<p>OCR के लिए भेजी गई फ़ाइलें मेमोरी में प्रोसेस होती हैं। इस प्रक्रिया में कार्ड की मूल इमेज या PDF केस में नहीं जोड़ी जाती। डिस्क पर मौजूद चुनी हुई फ़ाइल कार्यालय के नियंत्रण में रहती है। समीक्षा के बाद स्वीकार की गई जानकारी केस में जुड़ सकती है। कोई संशोधित Word फ़ाइल जानबूझकर केस में वापस सहेजी जाए तो उसकी कॉपी एन्क्रिप्ट करके रखी जाती है। केस में केवल ज़रूरी दस्तावेज़ जोड़ें।</p>
+<p>डाउनलोड की गई Word फ़ाइलों, संपादन या प्रिन्ट में Word या Windows की बनाई अस्थायी फ़ाइलों, सिंक या साझा की गई प्रतियों, प्रिन्ट कतार और काग़ज़ी प्रतियों में व्यक्तिगत जानकारी रह सकती है। डेटाबेस का एन्क्रिप्शन इन प्रतियों को सुरक्षित नहीं करता। कार्यालय तय करे कि इन्हें कौन देख, भेज, छाप, रख या नष्ट कर सकता है। निबन्धन प्राधिकरण या अन्य प्राप्तकर्ताओं को जानकारी केवल अनुमति या कानूनी आवश्यकता के अनुसार दें।</p>
+
+<h3>5. डेटा कितने समय तक रहता है और कैसे हटता है</h3>
+<p>केस, उनका इतिहास, गतिविधि अभिलेख, बैकअप और निर्यातित प्रतियाँ काम और लागू अभिलेख-संरक्षण या कानूनी दायित्वों के लिए जितने समय तक ज़रूरी हों, उन्हें रखना कार्यालय की ज़िम्मेदारी है। ऐप में बैकअप की अवधि तय करने की सेटिंग है। उससे केस, अन्य स्थानों पर रखी पुरानी प्रतियाँ, छपे दस्तावेज़ या ऑनलाइन सेवा के पास की कॉपी नहीं हटती। जहाँ जानकारी हटाना उचित हो, कार्यालय वर्तमान अभिलेख, पुराने संस्करण, बैकअप, निर्यातित और काग़ज़ी प्रतियों को अलग-अलग देखे। सामान्य तरीके से फ़ाइल हटाने पर स्टोरेज से उसका डेटा पूरी तरह मिट जाने की गारंटी नहीं है।</p>
+
+<h3>6. गोपनीयता अनुरोध और भारतीय कानून</h3>
+<p>अपने केस के सम्बन्ध में दस्तावेज़ तैयार करने वाले कार्यालय से संपर्क करें। गोपनीयता से जुड़े प्रश्न, शिकायत या अनुरोध सही कार्यालय तक पहुँचाने के लिए <a href="mailto:rajofkhurja@gmail.com">rajofkhurja@gmail.com</a> (दुर्गेश कुमार गुप्ता, भारत) पर लिखें। लागू कानून के अनुसार अपनी जानकारी देखने, ठीक कराने या हटाने का अनुरोध, शिकायत या आगे होने वाली सहमति-आधारित वैकल्पिक प्रोसेसिंग के लिए सहमति वापस लेने का अनुरोध कर सकते हैं। कार्यालय आपकी पहचान की पुष्टि कर सकता है और कानूनी आवश्यकता होने पर अभिलेख रख सकता है। अनुरोध का संक्षिप्त विवरण और उपलब्ध हो तो केस का संदर्भ दें। पूरा आधार नम्बर, PAN, मूल पहचान दस्तावेज़, पासवर्ड या रिकवरी कोड ईमेल पर न भेजें।</p>
+<p>लागू भारतीय गोपनीयता, आधार और अभिलेख-संरक्षण नियमों का पालन करना कार्यालय की ज़िम्मेदारी है। <a href="https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf">डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023</a> और <a href="https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf#page=24">डिजिटल व्यक्तिगत डेटा संरक्षण नियम, 2025</a> अलग-अलग चरणों में लागू होते हैं। अधिकार और दायित्व सम्बन्धित प्रावधान के प्रभावी होने और उस काम पर लागू होने के अनुसार तय होते हैं।</p>
+
+<h3>7. इस नीति का वेबपेज</h3>
+<p>इस पेज पर कोई फ़ॉर्म या प्रकाशक द्वारा जोड़ी गई एनालिटिक्स नहीं है। GitHub Pages पर पेज खुलने पर GitHub सुरक्षा के लिए आगंतुक का IP पता दर्ज करता है। <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub की गोपनीयता सूचना</a> देखें। Microsoft Store और बाहरी लिंक पर सम्बन्धित सेवा की गोपनीयता प्रक्रियाएँ लागू होती हैं।</p>
+</article>
+</main>
+<footer><a href="#top">Back to top <span lang="hi">/ ऊपर जाएँ</span></a></footer>
+</body>
+</html>
